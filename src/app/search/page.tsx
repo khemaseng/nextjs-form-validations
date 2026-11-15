@@ -7,13 +7,13 @@ export default function SearchPage(){
     return(
   <div> PathName: {pathName}
     <button className="border p-4 rounded" onClick={() => router.push('/')}>
-     HomePage
+     Home page
     </button>
     <button className="border p-4 rounded" onClick={() => router.forward()}>
-     Next
+     Next page
     </button>
     <button className="border p-4 rounded" onClick={() => router.back()}>
-     Back 
+     Back to previous page
    </button>
    
      Search Params : {searchParams.get('category')}
