@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-export async function GET(req: NextRequest) { // CHANGED: removed the { searchParams } argument
+export async function GET(req: NextRequest) { 
   const category = req.nextUrl.searchParams.get("category") ?? ""; // CHANGED
   console.log("===> Category Value: ", category);
   const response = await fetch(
