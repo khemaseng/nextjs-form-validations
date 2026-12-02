@@ -25,7 +25,7 @@
     "npm": "^11.19.1",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "react-hook-form": "^7.87.0",
+    "react-hook-form": "^7.92.0",
     "shadcn": "^4.22.1",
     "sonner": "^2.0.8",
     "swr": "^2.5.1",

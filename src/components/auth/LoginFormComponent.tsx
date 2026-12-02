@@ -41,7 +41,7 @@ const formSchema = z.object({
   .regex(/[^A-Za-z0-9]/, { message: "Must contain at least one special character" })
 })
 
-export function LoginFormComponent() {
+export function LoginForm() {
   // using react hook form
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),

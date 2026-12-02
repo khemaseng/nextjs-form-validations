@@ -23,12 +23,7 @@ async function ProductDetail({
           <h1 className="mt-8 mb-4 text-xl font-semibold">
             Recommandation Products
           </h1>
-          <RecommandationCategories category={category} />
-        </>
-      )}
-    </>
-  );
-}
+          <RecommandationCategories category={category} /> </> )}</>);}
 export default function ProductDetailPage({
   params,
   searchParams,

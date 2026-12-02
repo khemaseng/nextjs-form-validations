@@ -45,7 +45,7 @@ const formSchema = z.object({
     .regex(/[^A-Za-z0-9]/, { message: "Must contain at least one special character" }),
 })
 
-export function RegisterFormComponent() {
+export function RegisterForm() {
   const router = useRouter()
 
   // Generate a random 4-digit ID for unique testing
